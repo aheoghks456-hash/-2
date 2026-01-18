@@ -1,0 +1,5 @@
+
+streamlit
+pandas
+matplotlib
+pyngrok # ngrok을 Colab에서 실행할 때만 필요하며, Streamlit Cloud에서는 필요하지 않습니다.
